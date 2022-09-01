@@ -2,6 +2,8 @@ Welcome to the Assignment_Concept wiki!
 
 A few creations of my futuristic cat using creator nightcafe studio.
 
+This is a cat wondering. 
+
 ![Sleeping Cat](https://user-images.githubusercontent.com/112467084/187825571-903846a9-63df-4f68-a507-9fccfed3e0ca.jpg)
 
 ![hsDm592wvNHjW8ppKm1T--1--AW8G4](https://user-images.githubusercontent.com/112467084/187825598-6013a7d0-79dc-4247-92be-0410b387bbb7.jpg)
