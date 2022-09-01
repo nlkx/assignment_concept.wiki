@@ -7,8 +7,11 @@ This is a cat wondering.
 
 ![Sleeping Cat](https://user-images.githubusercontent.com/112467084/187825571-903846a9-63df-4f68-a507-9fccfed3e0ca.jpg)
 
-
+This blur image is supposedly just a cat.
 
 ![hsDm592wvNHjW8ppKm1T--1--AW8G4](https://user-images.githubusercontent.com/112467084/187825598-6013a7d0-79dc-4247-92be-0410b387bbb7.jpg)
+
+
+
 ![0xvS9aaUu6yW3Rpc0RVA--1--F0JWE](https://user-images.githubusercontent.com/112467084/187825615-8e784acd-1b5c-4434-b751-c29cbc865286.jpg)
 ![PARsUpEC2jI0FaDsS0PU](https://user-images.githubusercontent.com/112467084/187825633-24714d49-7ee8-4d4a-a893-564dcf3275dd.jpg)
