@@ -1,6 +1,6 @@
 Welcome to the Assignment_Concept wiki!
 
-A few creations of my futuristic cat using creator nightcafe studio. The style I chose is just mainly cyberpunk or synthwave as I wanted to create my future cat. 
+A few creations of my futuristic cat using creator nightcafe studio. The style I chose is just mainly cyberpunk or synthwave as I wanted to create my future cat. I'm really loving the luminous colours, the blue, the purple.. very iridescent vibe. 
 
 
 This is a cat wondering. 
