@@ -18,3 +18,9 @@ This is a cat sleeping.
 I use dreamy cat as the text prompt and it created this. 
 
 ![PARsUpEC2jI0FaDsS0PU](https://user-images.githubusercontent.com/112467084/187825633-24714d49-7ee8-4d4a-a893-564dcf3275dd.jpg)
+
+Another cat. It's very interesting how I'll use the same text but it creates a different image every time. 
+
+![A0rgXykxiL1EwY9eHYVe](https://user-images.githubusercontent.com/112467084/188036457-9adcff70-0c4f-4fa7-9a95-c6f6cd46ed00.jpg)
+
+
