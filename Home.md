@@ -26,3 +26,5 @@ Another cat. It's very interesting how I'll use the same text but it creates a d
 Using the same image as above. I evolved it with added text prompt - winter, snow mountain and fantasy.
 
 ![PKopekv8kQA0FoJRzLQ1](https://user-images.githubusercontent.com/112467084/188037926-870a4c5e-9106-453f-b359-b60fc0b1e4d0.jpg)
+
+
